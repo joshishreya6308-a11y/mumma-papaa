@@ -169,15 +169,22 @@ setInterval(updateLoveTimer, 1000);
 // PHOTO GALLERY
 // ===============================
 
+
 let currentPhoto = 0;
 
 function openPhoto(index) {
 
-    const allPhotos = document.querySelectorAll(".photo-gallery img");
+    const allPhotos = document.querySelectorAll(
+        ".photo-gallery img"
+    );
+
     const viewer = document.getElementById("photoViewer");
     const largePhoto = document.getElementById("largePhoto");
 
-    if (!allPhotos.length || !viewer || !largePhoto) return;
+    if (!allPhotos.length || !viewer || !largePhoto) {
+        console.error("Photo gallery elements not found!");
+        return;
+    }
 
     currentPhoto = index;
 
@@ -186,7 +193,6 @@ function openPhoto(index) {
     viewer.style.display = "flex";
     viewer.style.pointerEvents = "auto";
 }
-
 
 function closePhoto() {
 
@@ -198,16 +204,19 @@ function closePhoto() {
     }
 }
 
-
 function changePhoto(direction) {
 
-    const allPhotos = document.querySelectorAll(".photo-gallery img");
+    const allPhotos = document.querySelectorAll(
+        ".photo-gallery img"
+    );
+
     const largePhoto = document.getElementById("largePhoto");
 
     if (!allPhotos.length || !largePhoto) return;
 
     currentPhoto =
-        (currentPhoto + direction + allPhotos.length) % allPhotos.length;
+        (currentPhoto + direction + allPhotos.length)
+        % allPhotos.length;
 
     largePhoto.src = allPhotos[currentPhoto].src;
 }
