@@ -1,0 +1,229 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumma & Papa | Forever Love</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="auto">
+    <source src="./music/background.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- FLOATING HEARTS -->
+    <div id="hearts-container"></div>
+
+    <!-- MUSIC BUTTON -->
+    <button class="music-btn" onclick="toggleMusic()" id="musicButton">
+    ♫ Play Our Song
+</button>
+
+    <!-- PAGE 1: HOME -->
+    <section class="page active home" id="page1">
+
+        <div class="overlay"></div>
+
+        <div class="home-content">
+            <p class="small-title">A SPECIAL DAY FOR TWO SPECIAL PEOPLE</p>
+
+            <h1>Happy Anniversary</h1>
+
+            <h2>Mumma <span>❤</span> Papa</h2>
+
+            <p class="home-message">
+                Two hearts, One beautiful journey,
+                and a lifetime of togetherness.
+            </p>
+
+            <p class="date">14 December 2006 – Forever</p>
+
+            <button class="main-btn" onclick="startJourney()">
+                Start Our Love Story ❤
+            </button>
+        </div>
+
+        <div class="scroll-text">A JOURNEY OF LOVE</div>
+
+    </section>
+
+
+    <!-- PAGE 2: MEMORIES -->
+    
+<section class="page" id="page2">
+
+    <h1 class="gallery-title">Our Beautiful Memories ❤️</h1>
+    <p class="gallery-subtitle">
+        Every picture tells a beautiful story...
+    </p>
+
+    <div class="photo-gallery">
+
+        <img src="images/p1.png" onclick="openPhoto(0)">
+        <img src="images/p2.png" onclick="openPhoto(1)">
+        <img src="images/p3.png" onclick="openPhoto(2)">
+        <img src="images/p4.png" onclick="openPhoto(3)">
+        <img src="images/p5.png" onclick="openPhoto(4)">
+        <img src="images/p6.png" onclick="openPhoto(5)">
+        <img src="images/p7.png" onclick="openPhoto(6)">
+        <img src="images/p8.png" onclick="openPhoto(7)">
+        <img src="images/p9.png" onclick="openPhoto(8)">
+        <img src="images/p10.png" onclick="openPhoto(9)">
+
+    </div>
+
+    <div class="photo-viewer" id="photoViewer">
+        <button class="close-photo" onclick="closePhoto()">×</button>
+        <button class="prev-photo" onclick="changePhoto(-1)">❮</button>
+
+        <img id="largePhoto" src="" alt="Memory">
+
+        <button class="next-photo" onclick="changePhoto(1)">❯</button>
+    </div>
+<button class="next-button" onclick="showPage(3)">
+    Next Page ❤️ →
+</button>
+</section>
+
+
+
+    <!-- PAGE 3: LETTER -->
+    <section class="page letter-page" id="page3">
+
+        <div class="letter-container">
+
+            <p class="small-title">SOME WORDS FROM YOUR DAUGHTER</p>
+
+            <h1 class="section-title">A Letter For You 💌</h1>
+
+            <div class="letter-paper">
+
+                <h2>Dear Mumma & Papa,</h2>
+
+                <p>
+                    Today is not just another anniversary.
+                    It is a celebration of the most beautiful
+                    love story I have ever known.
+                </p>
+
+                <p>
+                    You both have shown me what true love means.
+                    It is not only about beautiful moments,
+                    but also about understanding, patience,
+                    care, respect and standing beside each other
+                    through every situation.
+                </p>
+
+                <p>
+                    Mumma, thank you for your endless love,
+                    your care and everything you do for our family.
+                </p>
+
+                <p>
+                    Papa, thank you for your strength,
+                    your support and for always being there for us.
+                </p>
+
+                <p>
+                    I feel so lucky to be your daughter.
+                    Your love is my biggest blessing,
+                    and your happiness means everything to me.
+                </p>
+
+                <p>
+                    I pray that your smiles never fade,
+                    your bond keeps growing stronger,
+                    and you keep creating beautiful memories together.
+                </p>
+
+                <p>
+                    Thank you for giving me a home filled with love.
+                    I love you both more than words can ever express.
+                </p>
+
+                <h2 class="letter-ending">
+                    Happy Anniversary Mumma & Papa! ❤️
+                </h2>
+
+                <h3>With lots of love,</h3>
+                <h2 class="daughter">Your Loving Daughter ❤️</h2>
+
+            </div>
+
+            <button class="main-btn" onclick="showPage(4)">
+                One Last Surprise ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 4: FINAL SURPRISE -->
+    <section class="page final-page" id="page4">
+
+        <div class="final-content">
+
+            <div class="rose">🌹</div>
+            <div class="love-counter">
+    <h2>Our Beautiful Journey Together ❤️</h2>
+    <div id="timer">
+        <div><span id="years">0</span><small>Years</small></div>
+        <div><span id="days">0</span><small>Days</small></div>
+        <div><span id="hours">0</span><small>Hours</small></div>
+        <div><span id="minutes">0</span><small>Minutes</small></div>
+        <div><span id="seconds">0</span><small>Seconds</small></div>
+    </div>
+    <p>Every second together is a beautiful memory. ❤️</p>
+</div>
+
+            <p class="small-title">20 YEARS OF LOVE & TOGETHERNESS</p>
+
+            <h1>Forever & Always</h1>
+
+            <h2>Mumma <span>❤</span> Papa</h2>
+
+            <div class="anniversary-number">20</div>
+
+            <h3>Beautiful Years Together</h3>
+
+            <p class="final-message">
+                Your love is my favourite story.
+                May your journey together be filled
+                with endless happiness, laughter
+                and countless beautiful moments.
+            </p>
+
+            <h2 class="forever">I LOVE YOU BOTH ❤️</h2>
+
+            <button class="main-btn" onclick="showPage(1)">
+                Relive Your Love Story ↻
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+        <button onclick="showPage(1)">Home</button>
+        <button onclick="showPage(2)">Memories</button>
+        <button onclick="showPage(3)">Letter</button>
+        <button onclick="showPage(4)">Surprise</button>
+    </nav>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
