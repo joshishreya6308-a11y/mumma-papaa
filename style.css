@@ -47,11 +47,25 @@ span {
 
 /* PAGE 1 */
 
+
+/* PAGE 1 */
+
 .home {
     background:
-        linear-gradient(rgba(15,0,5,.65), rgba(15,0,5,.8)),
-        url("images/background.jpg") center/cover no-repeat;
+        linear-gradient(
+            rgba(15,0,5,.65),
+            rgba(15,0,5,.8)
+        ),
+        radial-gradient(
+            circle at center,
+            #52111e,
+            #160609 75%
+        );
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
 
 .home-content {
     z-index: 2;
